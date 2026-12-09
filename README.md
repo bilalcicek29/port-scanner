@@ -23,11 +23,8 @@ Harici hiçbir kütüphane (`pip install`) kurmaya gerek kalmadan doğrudan çal
 
 Sisteminizde **Python 3.x** yüklü olması yeterlidir. Herhangi bir ek paket kurulumu gerekmez.
 
-1. Projeyi bilgisayarınıza indirin:
-   ```bash
-   git clone https://github.com/kullanici-adin/python-port-tarayici.git
-   cd python-port-tarayici
-   ```
+1. Projeyi indir: bu sayfadaki yeşil **Code** butonuna tıkla, **Download ZIP** seç ve zip dosyasını bir klasöre çıkart. 
+Sonra terminalde o klasöre gir.
 
 2. Uygulamayı çalıştırın:
    ```bash
